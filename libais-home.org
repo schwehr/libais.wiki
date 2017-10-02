@@ -1,6 +1,6 @@
 * Introduction
 
-Welcome to the libais wiki!  libais is a parser for [[http://en.wikipedia.org/wiki/Automatic_Identification_System][Automatic Identification System (AIS)]] messages sent to and from ships.  AIS is primarily defined by the paywalled ITU 1371-3 (or newer) document.  However, Eric Raymond has put together [[http://gpsd.berlios.de/AIVDM.txt][AIVDM.txt]], which does an excellent job of covering the details of the NMEA payloads returned from AIS receivers.
+Welcome to the libais wiki!  libais is a parser for [[http://en.wikipedia.org/wiki/Automatic_Identification_System][Automatic Identification System (AIS)]] messages sent to and from ships.  AIS is primarily defined by the paywalled ITU 1371-3 (or newer) document.  However, Eric Raymond has put together [[http://www.catb.org/gpsd/AIVDM.html][AIVDM.html]], which does an excellent job of covering the details of the NMEA payloads returned from AIS receivers.
 
 * License
 
